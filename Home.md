@@ -1,1 +1,4 @@
-Welcome to the AshenVoid wiki!
+幻影来到 Ashen Void Mod Wiki 主页。
+
+NPC 列表：
+[Nightmare Of Corruption](/NPC/NightmareCorruption)
